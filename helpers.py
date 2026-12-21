@@ -89,7 +89,7 @@ def get_mcp_servers_path(path: str | None = None) -> Path:
     
     # Default: config/mcp-servers.json relative to repository root
     repo_root = Path(__file__).resolve().parent
-    return repo_root / "config" / "mcp-servers.json"
+    return repo_root / "config" / "mcp-servers-http.json"
 
 
 def load_mcp_servers(path: str) -> dict:
