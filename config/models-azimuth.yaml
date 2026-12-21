@@ -1,0 +1,7 @@
+# Models availables with https://azimuth.ign.fr (IGN, internal)
+# key: short name used on the command line
+#   model:  MODEL_NAME passed to pytest (provider:model)
+#   report: report file name written under reports/
+qwen3-coder:
+  model: azimuth:qwen3-coder:latest
+  report: qwen3-coder.md

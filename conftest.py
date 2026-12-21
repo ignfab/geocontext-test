@@ -137,6 +137,26 @@ def _create_model_albert(model_name) -> ChatOpenAI:
     )
 
 
+def _create_model_azimuth(model_name) -> ChatOpenAI:
+    AZIMUTH_API_KEY = os.getenv("AZIMUTH_API_KEY")
+    
+    if not AZIMUTH_API_KEY:
+        raise ValueError("AZIMUTH_API_KEY is not set")
+    
+    return ChatOpenAI(
+        base_url="https://azimuth-api.ign.fr/v1",
+        api_key=AZIMUTH_API_KEY,
+        model=model_name.replace("azimuth:", ""),
+        temperature=0.0,
+        model_kwargs={
+            "extra_headers": {
+                "enable-auto-tool-choice": "true",
+                "tool-call-parser": "true"
+            }
+        }
+    )
+
+
 @pytest.fixture(scope="session")
 def model():
     if MODEL_NAME.startswith("onyxia:"):
@@ -144,6 +164,9 @@ def model():
 
     if MODEL_NAME.startswith("albert:"):
         return _create_model_albert(MODEL_NAME)
+
+    if MODEL_NAME.startswith("azimuth:"):
+        return _create_model_azimuth(MODEL_NAME)
 
     if MODEL_NAME.startswith("mistralai:") and not os.getenv("MISTRAL_API_KEY"):
         raise ValueError("MISTRAL_API_KEY is not set")
