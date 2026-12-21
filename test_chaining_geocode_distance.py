@@ -1,11 +1,7 @@
 import pytest
 
-from config.constants import GEOCONTEXT_DEV, TOOL_DISTANCE, TOOL_GEOCODE
+from config.constants import TOOL_DISTANCE, TOOL_GEOCODE
 from helpers import extract_numbers
-
-pytestmark = pytest.mark.skipif(
-    not GEOCONTEXT_DEV, reason="distance tool requires geocontext 0.10.x (GEOCONTEXT_DEV=1)"
-)
 
 USER_INPUT = "Quelle distance à pied entre la gare de Lyon et la tour Eiffel ?"
 

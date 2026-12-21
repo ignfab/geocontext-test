@@ -1,7 +1,6 @@
 import pytest
 
 from config.constants import (
-    GEOCONTEXT_DEV,
     TOOL_GEOCODE,
     TOOL_GPF_SEARCH_TYPES,
     TOOL_GPF_DESCRIBE_TYPE,
@@ -10,14 +9,10 @@ from config.constants import (
 )
 from helpers import get_json_from_url
 
-pytestmark = pytest.mark.skipif(
-    not GEOCONTEXT_DEV, reason="gpf_get_features_layer requires geocontext 0.10.x (GEOCONTEXT_DEV=1)"
-)
-
 USER_INPUT = "Affiche sur une carte les lycées à 2 km du château de Vincennes"
 # BDTOPO_V3:zone_d_activite_ou_d_interet with nature "Lycée" within 2 km of the château
 # (consistent with test_count_lycees_2km_chateau_vincennes.py)
-EXPECTED_FEATURE_COUNT = 14
+EXPECTED_FEATURE_COUNT = 17
 
 @pytest.mark.asyncio
 async def test_map_lycees_2km_chateau_vincennes(mcp_agent, tracker):

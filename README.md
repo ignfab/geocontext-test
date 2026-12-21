@@ -80,8 +80,6 @@ uv run pytest
 
 ## Tests
 
-> Tool names are given for geocontext 0.10.x (`GEOCONTEXT_DEV=1`). With 0.9.x, `gpf_*` tools are named `gpf_wfs_*`, counts rely on `gpf_wfs_get_features` and tests using `distance` are skipped (see [config/constants.py](config/constants.py)).
-
 ### Single tool tests
 
 | File                                                   | Tool                    | Description                                                                 |

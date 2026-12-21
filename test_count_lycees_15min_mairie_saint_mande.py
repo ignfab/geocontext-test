@@ -1,17 +1,12 @@
 import pytest
 
 from config.constants import (
-    GEOCONTEXT_DEV,
     TOOL_GPF_SEARCH_TYPES,
     TOOL_GPF_DESCRIBE_TYPE,
     TOOL_GPF_COUNT_FEATURES,
     TOOL_GPF_GET_FEATURES,
 )
 from helpers import extract_numbers
-
-pytestmark = pytest.mark.skipif(
-    not GEOCONTEXT_DEV, reason="travel_time_filter requires geocontext 0.10.x (GEOCONTEXT_DEV=1)"
-)
 
 # Coordinates of the mairie are given to avoid testing the geocode chaining
 MAIRIE_LON, MAIRIE_LAT = 2.419123, 48.843218
