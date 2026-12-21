@@ -1,89 +1,109 @@
 # Test Report
 
-*Report generated on 06-Oct-2026 at 01:18:40 by [pytest-md]*
+*Report generated on 21-Dec-2026 at 14:57:21 by [pytest-md]*
 
 [pytest-md]: https://github.com/hackebrot/pytest-md
 
 ## Summary
 
-58 tests ran in 312.73 seconds
+65 tests ran in 397.60 seconds
 
-- 53 passed
-- 5 skipped
+- 63 passed
+- 2 skipped
 
-## 53 passed
+## 63 passed
 
 ### test_adminexpress.py
 
-`test_adminexpress` 6.17s
+`test_adminexpress` 5.15s
 
 ### test_altitude.py
 
-`test_altitude` 4.36s
+`test_altitude` 4.41s
+
+### test_area_lac_daumesnil.py
+
+`test_area_lac_daumesnil` 10.15s
 
 ### test_assiette_sup.py
 
-`test_assiette_sup` 26.48s
+`test_assiette_sup` 26.99s
 
 ### test_cadastre.py
 
-`test_cadastre` 7.22s
+`test_cadastre` 6.03s
 
 ### test_chaining_cadastre_urbanisme.py
 
-`test_chaining_geocode_cadastre_urbanisme` 25.41s
+`test_chaining_geocode_cadastre_urbanisme` 22.78s
 
 ### test_chaining_discovery.py
 
-`test_chaining_discovery` 24.68s
+`test_chaining_discovery` 18.28s
 
 ### test_chaining_geocode_adminexpress.py
 
-`test_chaining_geocode_adminexpress` 7.12s
+`test_chaining_geocode_adminexpress` 7.21s
 
 ### test_chaining_geocode_altitude.py
 
-`test_chaining_geocode_altitude` 5.70s
+`test_chaining_geocode_altitude` 6.51s
 
 ### test_chaining_geocode_assiette_sup.py
 
-`test_chaining_geocode_assiette_sup` 25.48s
+`test_chaining_geocode_assiette_sup` 23.37s
+
+### test_chaining_geocode_distance.py
+
+`test_chaining_geocode_distance` 6.63s
 
 ### test_count_batiment_30m_angouleme.py
 
-`test_count_batiment_30m_angouleme` 15.80s
+`test_count_batiment_30m_angouleme` 14.52s
+
+### test_count_batiment_bbox_chateau_vincennes.py
+
+`test_count_batiment_bbox_chateau_vincennes` 6.57s
 
 ### test_count_batiment_saint_mande.py
 
-`test_count_batiment_saint_mande` 10.62s
+`test_count_batiment_saint_mande` 10.10s
+
+### test_count_lycees_15min_mairie_saint_mande.py
+
+`test_count_lycees_15min_mairie_saint_mande` 12.23s
 
 ### test_count_lycees_2km_chateau_vincennes.py
 
-`test_count_lycees_2km_chateau_vincennes` 39.30s
+`test_count_lycees_2km_chateau_vincennes` 13.34s
 
 ### test_describe_type.py
 
-`test_describe_type` 18.08s
+`test_describe_type` 21.20s
 
 ### test_france_capital.py
 
-`test_agent_creation_call_and_paris_in_response` 1.98s
+`test_agent_creation_call_and_paris_in_response` 2.13s
 
 ### test_geocode.py
 
-`test_geocode` 3.88s
+`test_geocode` 3.40s
 
 ### test_geocode_address_not_found.py
 
-`test_geocode_address_not_found` 3.76s
+`test_geocode_address_not_found` 3.05s
 
 ### test_get_feature_by_id.py
 
-`test_get_feature_by_id` 7.53s
+`test_get_feature_by_id` 7.29s
 
 ### test_get_features.py
 
-`test_get_features` 25.29s
+`test_get_features` 27.29s
+
+### test_hauteur_tour_montparnasse.py
+
+`test_hauteur_tour_montparnasse` 13.14s
 
 ### test_helpers.py
 
@@ -96,6 +116,8 @@
 `TestExtractNumbers.test_no_numbers` 0.00s
 
 `TestExtractNumbers.test_empty_string` 0.00s
+
+`TestGetJsonFromUrl.test_download_json` 0.01s
 
 `TestGetMcpServersPath.test_explicit_path` 0.00s
 
@@ -149,13 +171,29 @@
 
 `TestWriteAgentTrace.test_no_result_writes_nothing` 0.00s
 
+### test_highest_batiment_bbox_chateau_vincennes.py
+
+`test_highest_batiment_bbox_chateau_vincennes` 29.11s
+
+### test_map_commune_saint_mande.py
+
+`test_map_commune_saint_mande` 12.29s
+
+### test_map_lycees_2km_chateau_vincennes.py
+
+`test_map_lycees_2km_chateau_vincennes` 21.58s
+
+### test_nearest_lycee_chateau_vincennes.py
+
+`test_nearest_lycee_chateau_vincennes` 22.32s
+
 ### test_search_batiment.py
 
-`test_search_batiment` 9.59s
+`test_search_batiment` 11.31s
 
 ### test_search_ecoles.py
 
-`test_search_ecoles` 11.68s
+`test_search_ecoles` 5.92s
 
 ### test_tools_discovery.py
 
@@ -163,25 +201,13 @@
 
 ### test_urbanisme.py
 
-`test_urbanisme` 24.00s
+`test_urbanisme` 21.87s
 
-## 5 skipped
-
-### test_chaining_distance_piscine_caen.py
-
-`test_chaining_distance_piscine_caen` 0.00s
-
-### test_chaining_geocode_distance.py
-
-`test_chaining_geocode_distance` 0.00s
+## 2 skipped
 
 ### test_count_batiment_vendee.py
 
 `test_count_batiment_vendee` 0.00s
-
-### test_count_lycees_15min_mairie_saint_mande.py
-
-`test_count_lycees_15min_mairie_saint_mande` 0.00s
 
 ### test_mcp_concurrency.py
 

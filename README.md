@@ -24,7 +24,7 @@ See [CODING.md](CODING.md) for comprehensive setup instructions including:
 
 Generated with geocontext v0.9.8 :
 
-- [reports/claude-haiku-4-5.md](reports/claude-haiku-4-5.md) : OK
+- [reports/claude-haiku-4-5.md](reports/claude-haiku-4-5.md) : 1 test KO (`gpf_count_features tool was not called`, `gpf_get_features` called instead)
 - [reports/claude-sonnet-4-6.md](reports/claude-sonnet-4-6.md) : OK
 - [reports/gemini-3.5-flash.md](reports/gemini-3.5-flash.md) : OK
 - [reports/gemini-3.1-flash-lite.md](reports/gemini-3.1-flash-lite.md) : 1 test KO (`gpf_wfs_describe_type tool was not called`)
