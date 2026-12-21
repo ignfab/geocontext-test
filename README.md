@@ -24,7 +24,7 @@ See [CODING.md](CODING.md) for comprehensive setup instructions including:
 
 Generated with geocontext v0.9.8 :
 
-- [reports/claude-haiku-4-5.md](reports/claude-haiku-4-5.md) : OK
+- [reports/claude-haiku-4-5.md](reports/claude-haiku-4-5.md) : 1 test KO (`gpf_count_features tool was not called`, `gpf_get_features` called instead)
 - [reports/claude-sonnet-4-6.md](reports/claude-sonnet-4-6.md) : OK
 - [reports/gemini-3.5-flash.md](reports/gemini-3.5-flash.md) : OK
 - [reports/gemini-3.1-flash-lite.md](reports/gemini-3.1-flash-lite.md) : 1 test KO (`gpf_wfs_describe_type tool was not called`)
@@ -79,8 +79,6 @@ uv run pytest
 ```
 
 ## Tests
-
-> Tool names are given for geocontext 0.10.x (`GEOCONTEXT_DEV=1`). With 0.9.x, `gpf_*` tools are named `gpf_wfs_*`, counts rely on `gpf_wfs_get_features` and tests using `distance` are skipped (see [config/constants.py](config/constants.py)).
 
 ### Single tool tests
 

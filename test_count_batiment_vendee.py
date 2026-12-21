@@ -3,16 +3,12 @@ import os
 import pytest
 
 from config.constants import (
-    GEOCONTEXT_DEV,
     TOOL_GPF_COUNT_FEATURES,
     TOOL_GPF_GET_FEATURES,
 )
 from helpers import extract_numbers
 
 pytestmark = [
-    pytest.mark.skipif(
-        not GEOCONTEXT_DEV, reason="intersects_feature_filter requires geocontext 0.10.x (GEOCONTEXT_DEV=1)"
-    ),
     pytest.mark.skipif(
         os.getenv("SKIP_TEST_COUNT_BATIMENT_VENDEE", "1") == "1",
         reason="the GPF WFS ignores the cql_filter of a too large Vendée geometry and returns the count for "

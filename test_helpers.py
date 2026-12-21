@@ -78,7 +78,7 @@ class TestGetMcpServersPath:
         try:
             path = get_mcp_servers_path()
             # Should be config/mcp-servers.json relative to repo root
-            assert path.name == "mcp-servers.json"
+            assert path.name == "mcp-servers-http.json"
             assert path.parent.name == "config"
         finally:
             if old_val is not None:

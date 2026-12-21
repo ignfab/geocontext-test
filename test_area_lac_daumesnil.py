@@ -1,16 +1,11 @@
 import pytest
 
 from config.constants import (
-    GEOCONTEXT_DEV,
     TOOL_GPF_SEARCH_TYPES,
     TOOL_GPF_DESCRIBE_TYPE,
     TOOL_GPF_GET_FEATURES,
 )
 from helpers import extract_numbers
-
-pytestmark = pytest.mark.skipif(
-    not GEOCONTEXT_DEV, reason="spatial_extras requires geocontext 0.10.x (GEOCONTEXT_DEV=1)"
-)
 
 USER_INPUT = "Quelle est la superficie du lac Daumesnil ?"
 # BDTOPO_V3:plan_d_eau with toponyme "Lac Daumesnil": ~101 000 m² (~10.1 ha)

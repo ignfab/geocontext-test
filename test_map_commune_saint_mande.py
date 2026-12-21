@@ -1,16 +1,11 @@
 import pytest
 
 from config.constants import (
-    GEOCONTEXT_DEV,
     TOOL_ADMINEXPRESS,
     TOOL_GPF_GET_FEATURE_BY_ID_LAYER,
     TOOL_SHOW_MAP,
 )
 from helpers import get_json_from_url
-
-pytestmark = pytest.mark.skipif(
-    not GEOCONTEXT_DEV, reason="gpf_get_feature_by_id_layer requires geocontext 0.10.x (GEOCONTEXT_DEV=1)"
-)
 
 USER_INPUT = "Affiche la commune de Saint-Mandé sur une carte"
 # adminexpress returns the feature_ref of the commune (ADMINEXPRESS-COG.LATEST:commune, code INSEE 94067)

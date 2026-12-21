@@ -70,7 +70,7 @@ uv run pytest
 SKIP_TEST_MCP_CONCURRENCY=0 uv run pytest test_mcp_concurrency.py -v
 
 # Run test_count_batiment_vendee.py, skipped by default until #42 is fixed
-GEOCONTEXT_DEV=1 SKIP_TEST_COUNT_BATIMENT_VENDEE=0 uv run pytest test_count_batiment_vendee.py -v
+SKIP_TEST_COUNT_BATIMENT_VENDEE=0 uv run pytest test_count_batiment_vendee.py -v
 ```
 
 ### Inspecting the Agent Conversations
@@ -143,13 +143,13 @@ TRANSPORT_TYPE=http npm run start
 **Terminal 2** (in geocontext-test repository):
 
 ```bash
-GEOCONTEXT_DEV=1 MCP_SERVERS_PATH=config/mcp-servers-dev.json uv run pytest test_tools_discovery.py
+MCP_SERVERS_PATH=config/mcp-servers-dev.json uv run pytest test_tools_discovery.py
 ```
 
 Or run all tests:
 
 ```bash
-GEOCONTEXT_DEV=1 MCP_SERVERS_PATH=config/mcp-servers-dev.json uv run pytest
+MCP_SERVERS_PATH=config/mcp-servers-dev.json uv run pytest
 ```
 
 

@@ -1,16 +1,11 @@
 import pytest
 
 from config.constants import (
-    GEOCONTEXT_DEV,
     TOOL_GPF_SEARCH_TYPES,
     TOOL_GPF_DESCRIBE_TYPE,
     TOOL_GPF_GET_FEATURES,
 )
 from helpers import extract_numbers
-
-pytestmark = pytest.mark.skipif(
-    not GEOCONTEXT_DEV, reason="bbox_filter requires geocontext 0.10.x (GEOCONTEXT_DEV=1)"
-)
 
 # Bounding box around the Château de Vincennes, given to avoid testing the geocode chaining
 BBOX = {"west": 2.432, "south": 48.841, "east": 2.438, "north": 48.845}
